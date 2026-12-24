@@ -1,12 +1,12 @@
 [project]
 name = "sft_my"
-version = "1.0.0"
+version = "1.0.1"
 description = "Редактор списка программ КЕГЭ"
 readme = "README.md"
 license = { text = "MIT" }
 requires-python = ">=3.12,<3.13"
 dependencies = [
-    "flet==1.1.4",
+    "flet[desktop,cli]==1.1.4",
 ]
 
 [tool.flet.compile]

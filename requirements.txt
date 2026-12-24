@@ -1,1 +1,1 @@
-flet==1.1.4
+flet[desktop,cli]==1.1.4
