@@ -1,0 +1,9 @@
+[Desktop Entry]
+Type=Application
+Name=Редактор списка программ КЕГЭ
+Comment=Редактирование списка зарегистрированного ПО для КЕГЭ
+Exec=sft_my
+Icon=sft_my
+Terminal=false
+Categories=Utility;Education;
+StartupWMClass=sft_my
